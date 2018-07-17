@@ -14,8 +14,6 @@
 ## Jupyter
 [A gallery of interesting Jupyter Notebooks](https://github.com/jupyter/jupyter/wiki/A-gallery-of-interesting-Jupyter-Notebooks)  
 
-## DS
+## DS & ML
 [DS notebook libraries](https://github.com/jdwittenauer/ipython-notebooks)  
-
-## ML
 [demidovakatya/vvedenie-mashinnoe-obuchenie](https://github.com/demidovakatya/vvedenie-mashinnoe-obuchenie)  
