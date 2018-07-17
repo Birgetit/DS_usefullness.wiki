@@ -8,4 +8,6 @@
 ### Collections
 
 [A gallery of interesting Jupyter Notebooks](https://github.com/jupyter/jupyter/wiki/A-gallery-of-interesting-Jupyter-Notebooks)  
-[DS notebook libraries](https://github.com/jdwittenauer/ipython-notebooks)
+[DS notebook libraries](https://github.com/jdwittenauer/ipython-notebooks)  
+[demidovakatya/vvedenie-mashinnoe-obuchenie](https://github.com/demidovakatya/vvedenie-mashinnoe-obuchenie)  
+[Docker Cheat Sheet](https://github.com/eon01/DockerCheatSheet)
