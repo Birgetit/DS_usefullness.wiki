@@ -9,6 +9,9 @@
 ## Docker
 [Docker Cheat Sheet](https://github.com/eon01/DockerCheatSheet)
 
+## Algorithms and coding
+[Codekatas coding excercises](https://github.com/gudnm/codekatas/blob/master/codekatas.ipynb)
+
 # Collections
 
 ## Jupyter
