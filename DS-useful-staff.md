@@ -12,6 +12,10 @@
 ## Algorithms and coding
 [Codekatas coding excercises](https://github.com/gudnm/codekatas/blob/master/codekatas.ipynb)
 
+## Bash
+[Introduction to bash](https://data36.com/data-coding-101-introduction-bash/)  
+[Bash-скрипты статья-перевод на Хабре](https://habr.com/company/ruvds/blog/327754/)
+
 # Collections
 
 ## Jupyter
@@ -20,3 +24,10 @@
 ## DS & ML
 [DS notebook libraries](https://github.com/jdwittenauer/ipython-notebooks)  
 [demidovakatya/vvedenie-mashinnoe-obuchenie](https://github.com/demidovakatya/vvedenie-mashinnoe-obuchenie)  
+
+
+
+# Books
+
+## Bash
+[Data Science at the Command Line](https://www.datascienceatthecommandline.com)
